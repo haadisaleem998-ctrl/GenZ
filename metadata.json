@@ -1,0 +1,6 @@
+{
+  "name": "GENZ Edu AI",
+  "description": "Enterprise AI-powered education platform with multi-role dashboards, Firebase auth, FCM notifications, analytics, crashlytics, and interactive study hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
